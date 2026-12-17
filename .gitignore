@@ -1,8 +1,30 @@
-# Safe .gitignore for Maven Java project
 # Build artefacts
 target/
 build/
 dist/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+backend/staticfiles/
+backend/media/
+db.sqlite3
+
+# Node / React
+node_modules/
+frontend/build/
+frontend/dist/
+npm-debug.log*
+
+# Environment & Secrets
+.env
+*.env.local
+.env.*.local
 
 # IDE / editor files
 .idea/
